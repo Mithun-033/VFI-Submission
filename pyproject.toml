@@ -1,0 +1,28 @@
+[project]
+name = "vfi-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "kagglehub>=1.0.0",
+    "matplotlib>=3.11.0",
+    "optuna>=4.9.0",
+    "pandas>=3.0.3",
+    "rich>=15.0.0",
+    "torch==2.8.0",
+    "torchinfo>=1.8.0",
+    "torchvision==0.23.0",
+    "tqdm>=4.66.5",
+    "triton-windows>=3.4.0,<3.5.0",
+    "triton-muon-adamw==1.0.0",
+    "av<14",
+]
+
+[tool.uv.sources]
+torch = { index = "pytorch" }
+torchvision = { index = "pytorch" }
+
+[[tool.uv.index]]
+name = "pytorch"
+url = "https://download.pytorch.org/whl/cu128"
